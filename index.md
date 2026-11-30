@@ -24,7 +24,7 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <main class="ul-main">
 <header class="ul-hero">
 <p class="ul-kick">ULTIMATE SUGARGOO SPREADSHEET</p>
-<h1>The full Sugargoo index</h1>
+<h1>Ultimate Sugargoo Spreadsheet: the full index</h1>
 <p>One page, every route. Pick a cell in a table to open the Sugargoo view with that exact filter applied. The directory behind these links held <b>14,700+ style records</b> at the time of writing; counts change as items are added or removed.</p>
 <div class="ul-actions"><a class="ul-btn" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=sugargoo&amp;utm_source=ultimate_sugargoo&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">Open everything ↗</a><a class="ul-btn alt" href="#categories">Jump to the tables ↓</a></div>
 </header>
