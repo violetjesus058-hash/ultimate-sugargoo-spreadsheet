@@ -54,6 +54,7 @@ export default defineConfig({
       { text: "Brands", link: "/#brands" },
       { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=sugargoo&utm_source=ultimate_sugargoo&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
       { text: "Guide", link: "/guide" },
+      { text: "Discord", link: "https://discord.gg/jtc399kUQV", target: '_blank', rel: 'nofollow noopener noreferrer' },
       { text: "Privacy", link: "/privacy-policy" }
     ],
     sidebar: false,
