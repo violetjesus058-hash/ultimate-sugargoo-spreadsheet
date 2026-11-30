@@ -171,6 +171,13 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <section id="notes"><h2><i>13</i> Notes and disclaimer</h2>
 <p><b>Independent navigation site.</b> Ultimate Sugargoo Spreadsheet does not sell products and does not process payments, orders, warehouse inspection, shipping, refunds or after-sales support. Links open a third-party directory with the Sugargoo platform selected. Prices, stock, images, sizing, link status and fees can change. Brand names and images belong to their owners; no official partnership, authenticity guarantee or purchase protection is claimed. QC photo filtering is not offered because the directory does not yet hold QC data.</p>
 </section>
-<footer class="ul-foot"><strong>Ultimate Sugargoo Spreadsheet</strong><nav><a href="/">Index</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=sugargoo&amp;utm_source=ultimate_sugargoo&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
+<section class="gd-teaser gd gd-doc" id="how-it-works">
+<h2>How a shopping agent works</h2>
+<p>A short orientation for first-time users of the index: what a shopping agent does and how an order moves from link to doorstep.</p>
+<ol class="gd-steps"><li><b>Paste the link</b><span>Copy the product link from the Chinese marketplace (for example Taobao, Weidian or 1688) into the agent and pick size and colour. The agent places the order for you.</span></li><li><b>It arrives at the warehouse</b><span>The seller ships inside China to the agent's warehouse. You pay the item price plus China domestic shipping first.</span></li><li><b>Check the QC photos</b><span>The warehouse takes photos of what arrived. Compare them with the listing and decide whether to keep, exchange or return, following that platform's rules.</span></li><li><b>Consolidate and ship abroad</b><span>Once everything has arrived you choose a shipping line, pay international shipping, and the items go out in one parcel.</span></li></ol>
+<p class="gd-more"><a href="/guide">Read the full beginner guide: shipping, customs, perks and FAQ →</a></p>
+</section>
+
+<footer class="ul-foot"><strong>Ultimate Sugargoo Spreadsheet</strong><nav><a href="/">Index</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=sugargoo&amp;utm_source=ultimate_sugargoo&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
 </main>
 </div>

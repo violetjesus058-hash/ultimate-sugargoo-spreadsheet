@@ -53,6 +53,7 @@ export default defineConfig({
       { text: "Use cases", link: "/#uses" },
       { text: "Brands", link: "/#brands" },
       { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=sugargoo&utm_source=ultimate_sugargoo&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
+      { text: "Guide", link: "/guide" },
       { text: "Privacy", link: "/privacy-policy" }
     ],
     sidebar: false,
