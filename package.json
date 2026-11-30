@@ -1,7 +1,7 @@
 {
-  "name": "oopbuy-spreadsheet-budget",
+  "name": "ultimate-sugargoo-spreadsheet",
   "version": "1.0.0",
-  "description": "Oopbuy Spreadsheet budget data and navigation directory",
+  "description": "The complete Sugargoo index: every category by price band, season, use case, sort order and brand, with 14,000+ style records behind one set of filter links.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",
