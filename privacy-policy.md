@@ -1,6 +1,7 @@
 ---
-title: Ultimate Sugargoo Spreadsheet Privacy Policy
-description: Privacy Policy for Ultimate Sugargoo Spreadsheet, an independent navigation site.
+title: "Privacy Policy | Ultimate Sugargoo Spreadsheet"
+description: "Privacy Policy for Ultimate Sugargoo Spreadsheet, an independent navigation site."
+aside: false
 ---
 # Privacy Policy
 
